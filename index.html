@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#fcfaf6">
 <meta name="format-detection" content="telephone=no,email=no"><meta name="color-scheme" content="light">
-<title>番禺宾馆 · 蔚然城市会客厅｜三阶段提案与在线测算</title>
-<meta property="og:title" content="番禺宾馆 · 蔚然城市会客厅"><meta property="og:description" content="唐卡与珠宝首发 · 广州十三行联名及三阶段在线测算">
-<meta name="description" content="蔚然运营。首批选唐卡、和田玉与南红，联动达人和门店。以广州十三行为文化主题，拓展全国非遗和海外订货。">
+<title>番禺宾馆 · 蔚然城市会客厅｜一场永不落幕的中国非遗订货会</title>
+<meta property="og:title" content="番禺宾馆 · 蔚然城市会客厅"><meta property="og:description" content="第一场，从一幅唐卡开始。画师带原作，买家到馆看样，蔚然接单交付，宾馆承接住宿、宴请与会务。">
+<meta name="description" content="蔚然拟在番禺宾馆常年举办中国非遗订货会。先做唐卡原作专场，再以珠宝、广彩、织绣承接门店复购与海外订货。可分别试算项目经营和宾馆增量。">
 <style>@font-face{font-family:WR;src:url("assets/title.woff") format("woff");font-display:optional;font-weight:700}
 :root{--paper:#fcfaf6;--ink:#142436;--deep:#142334;--red:#9d3726;--line:#dedbd1;--gold:#f6d29c;--sub:#515c66;--serif:WR,"Songti SC","SimSun","Noto Serif CJK SC",serif;--num:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box} [hidden]{display:none!important} html{scroll-behavior:smooth;scroll-padding-top:79px;-webkit-text-size-adjust:100%}
@@ -323,6 +323,76 @@ dialog[open]{-webkit-overflow-scrolling:touch}
  .inputbox{height:44px}#calcResult table{font-variant-numeric:tabular-nums}
 }
 @media(max-width:350px){.hero .actions.wxHero{gap:6px}.hero .actions.wxHero .btn{padding:9px 8px}}
+/* V22.4 经营提案。保留 V22.3 的试算与分享输入格式。 */
+.hero img{width:70%;left:auto;object-position:50% 48%}
+.hero:after{background:linear-gradient(90deg,#0d1d2f 0%,#0d1d2f 30%,rgba(13,29,47,.95) 38%,rgba(13,29,47,.1) 69%,rgba(12,25,40,.09))}
+.hero .wrap{padding-block:clamp(45px,4vw,80px)}
+.hero h1{font-size:clamp(46px,4.55vw,79px);line-height:1.24}
+.hero .promise{color:var(--gold);font:700 clamp(21px,1.94vw,33px)/1.48 var(--serif);margin:20px 0 0;letter-spacing:.025em}
+.hero .lead{margin-top:9px;font-size:clamp(16px,1.26vw,21px);line-height:1.82}
+.channels{background:#f6f1e8;border-bottom:1px solid #e1d9cb}
+.channels .wrap{display:grid;grid-template-columns:1fr 1fr;padding:26px 0}
+.channels a{display:flex;align-items:baseline;gap:18px;padding:0 7% 0 0}
+.channels a+a{border-left:1px solid #d7ccba;padding:0 0 0 7%}
+.channels span{font:italic 24px/1.15 var(--num);color:var(--red)}
+.channels h2{font-size:24px}
+.channels h2:after{content:" ↘";color:var(--red);font:400 17px/1.2 sans-serif}
+.channels a:hover h2{color:var(--red)}
+.channels p{margin-top:6px;line-height:1.75;color:#384656}
+.compare{margin-top:23px;border-block:1px solid var(--line);padding-block:20px}
+.compare h3{font-size:22px}
+.compare p{margin-top:8px}
+.compare b{color:var(--red);white-space:nowrap}
+#orderRoute{display:flex;align-items:center;gap:22px;margin:2px 0 18px}
+#orderRoute button{font-size:15px;font-weight:600;min-height:42px;line-height:1.6;padding:6px 16px;border:1px solid #cec4b3;border-radius:4px}
+#orderRoute button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#ffebcb}
+#sampleInfo dl>div{grid-template-columns:4.25em 1fr}
+.orderMath{display:grid;grid-template-columns:1.55fr 1fr;gap:5%;align-items:center;padding:27px 3.2%;color:#fff;background:#122538;border-radius:5px}
+.orderMath .eyebrow{font-size:13px;color:var(--gold);margin-bottom:8px}
+.orderMath h3{font-size:clamp(21px,1.78vw,27px);margin-bottom:8px}
+.orderMath p{color:#f1f3f5;font-size:15px}
+.sumLine{border-left:1px solid #bba87f70;padding-left:11%;font-size:14px;color:#e4e8ed}
+.sumLine strong{display:block;font:700 clamp(20px,2.1vw,30px)/1.6 var(--serif);color:var(--gold);margin:3px 0}
+.sumLine small{font-size:13px}
+.heritage{margin:24px 0;font-size:16px;color:#434e59;line-height:1.8}
+@media(max-width:840px){
+ .orderMath{grid-template-columns:1fr;gap:15px;padding:20px 18px}
+ .sumLine{border:0;border-top:1px solid #bba87f70;padding:13px 0 0}
+ .orderMath .eyebrow{font-size:12px;letter-spacing:.02em;gap:6px}
+ .orderMath h3{font-size:clamp(17px,4.9vw,22px)}
+ .orderMath p,.heritage{font-size:14px}
+}
+.place h3{margin-bottom:12px}
+.place .paired{margin-bottom:15px}
+.place .detail p+p{margin-top:12px}
+@media(max-width:1050px){
+ .hero img{width:78%}
+ .hero:after{background:linear-gradient(90deg,#0d1d2f 22%,rgba(13,29,47,.84) 40%,rgba(13,29,47,.02) 89%)}
+ .channels a{gap:12px}
+}
+@media(max-width:700px){
+ .hero img{width:100%;height:100%;object-position:65% 44%}
+ .hero:after{background:linear-gradient(90deg,#08182cd9,rgba(11,24,39,.69) 45%,#0b18270c 100%),linear-gradient(0deg,#0b192cfa 0%,#0b192cd4 27%,transparent 72%)}
+ .hero .wrap{padding-block:29px 26px}
+ .hero h1{font-size:clamp(32px,9.2vw,47px);line-height:1.31}
+ .hero .promise{margin-top:29px;font-size:clamp(19px,5.5vw,25px);letter-spacing:.005em}
+ .hero .lead{font-size:clamp(13.5px,3.93vw,17px);line-height:1.75}
+ .channels .wrap{grid-template-columns:1fr;padding-block:4px}
+ .channels a,.channels a+a{padding:14px 0;gap:12px;border:0}
+ .channels a+a{border-top:1px solid #ddd4c6}
+ .channels h2{font-size:19px}
+ .channels span{font-size:18px}
+ .channels p{font-size:14px;margin-top:3px}
+ .compare{margin-top:14px;padding:15px 0}
+ .compare h3{font-size:18px}
+ .compare a{font-size:13px}
+ .headline .linksUnder{column-gap:15px}
+ #sampleInfo dl>div{grid-template-columns:3.55em 1fr}
+ #orderRoute{gap:10px;margin:2px 0 15px}
+ #orderRoute button{font-size:14px;padding:7px 15px}
+ #sampleTabs button{min-height:42px}
+}
+@media print{.channels .wrap,.compare{break-inside:avoid}.hero .wrap{padding-block:25px}.hero .lead{font-size:15px}}
 </style><!--
 
 
@@ -445,65 +515,83 @@ License: SIL-1.1
 <main><noscript><div class="minor wrap">当前浏览环境未启用脚本，可先查看提案原值。</div></noscript>
 <section id="overview">
 <div class="hero">
-<img src="assets/brand.webp" alt="番禺宾馆珠宝与文玩选品空间示意" fetchpriority="high">
+<img src="assets/thangka.webp" alt="唐卡原作陈列场景示意" fetchpriority="high">
 <div class="wrap">
-<div class="eyebrow">广州 · 市桥　/　3,183.45 ㎡</div>
+<div class="eyebrow">广州 · 市桥　/　拟用面积 3,183.45 ㎡</div>
 <h1>番禺宾馆<br>蔚然城市会客厅</h1>
-<p>首批以唐卡、和田玉、南红打开市场。<br>广州十三行串起全国非遗与海外买手。</p>
-<div class="actions wxHero"><button type="button" class="btn" data-try="op">项目试算</button><button type="button" class="btn ghost" data-try="hotel">宾馆收益试算</button><a class="wxRead" href="#start">看方案 ↓</a></div>
+<p class="promise">一场永不落幕的中国非遗订货会</p>
+<p class="lead">首场从唐卡开始，画师讲画，藏家看原作。<br>常年接待海内外买手，看样、订货、补货。</p>
+<div class="actions wxHero"><a class="btn" href="#start">看唐卡首单 ↓</a><button type="button" class="btn ghost" data-try="hotel">宾馆试算</button><button type="button" class="wxRead" data-try="op">项目试算</button></div>
 </div>
 </div>
+<div class="channels"><div class="wrap">
+<a href="#business"><span>01</span><div><h2>蔚然接订单</h2><p>唐卡逐件卖，珠宝到店试戴，广彩按样订做。蔚然赚销售毛利、联营分成或服务费。</p></div></a>
+<a href="#hotel"><span>02</span><div><h2>宾馆接客人</h2><p>画师和买手住店，采购团订餐、租会场。宾馆按团号核账，离店后再跟进企业年会。</p></div></a>
+</div></div>
 <div class="headline"><div class="wrap">
-<div class="flex"><h2>首年经营测算</h2><span class="minor">筹备 2 个月 · 营业 12 个月</span></div>
+<div class="flex"><h2>蔚然首年经营测算</h2><span class="minor">筹备 2 个月 · 营业 12 个月</span></div>
 <div class="metrics" id="mainMetrics"><div><span>商品净流水</span><strong>6.60<em>亿元</em></strong></div><div><span>项目收入</span><strong>1.64<em>亿元</em></strong></div><div><span>税后净利润</span><strong>3,419.04<em>万元</em></strong></div><div><span>建议周转备资</span><strong>3,200<em>万元</em></strong></div></div>
-<p class="minor">四个板块合并测算。股权投资、估值与退出回款单列。</p>
-<div class="linksUnder"><a class="jump" href="#hotel">宾馆增量收益</a><a class="jump" href="#organization">组织与岗位</a><a class="jump" href="#value">资本估值</a><a class="jump" href="#listing">上市培育</a><a class="jump" href="#acquisition" id="topDeal">并购退出</a></div><p id="oldLink" class="minor" hidden>这是旧版测算链接。当前展示新版统一方案，旧参数未套入。</p>
+<p class="minor">按四个板块、多个品类全年计划合计。商品净流水是交易规模，唐卡专场未单列预测。<span id="coverLine"></span></p>
+<div class="compare"><div class="flex"><h3>同样的租金，宾馆能多赚多少？</h3><a class="jump" href="#hotel">看宾馆明细</a></div>
+<p>按计划接待，宾馆首年比普通出租多贡献 <b id="stayFull">114.36 万元</b>。若接待与推广计划只完成一半，<span id="stayHalf">可按实际团量试算。</span></p>
+<p class="minor">两种方案均按月租 18 万元比较。这里算宾馆的税前经营贡献，不计入蔚然利润。</p></div>
+<div class="linksUnder"><a class="jump" href="#firstYear">四板块明细</a><a class="jump" href="#organization">组织与岗位</a><a class="jump" href="#value">资本估值</a><a class="jump" href="#listing">上市培育</a><a class="jump" href="#acquisition" id="topDeal">并购退出</a></div><p id="oldLink" class="minor" hidden>这是旧版测算链接。当前展示新版统一方案，旧参数未套入。</p>
 </div></div>
 <div class="wrap roadmap">
-<a href="#start"><small>一期　/　营业第 1–12 月</small><strong>唐卡与珠宝先行，海内外试销</strong><p>达人带客看货，门店承接试戴和复购。</p><span class="roadNums"></span></a>
-<a href="#assets"><small>二期　/　第 13–36 月</small><strong>并购上下游，扩大分销</strong><p>整合关键工序、品牌权利与全国渠道。</p><span class="roadNums"></span></a>
-<a href="#world"><small>三期　/　第 37–72 月</small><strong>中国团队出海，在当地再创业</strong><p>当地选品、当地生产销售，优质品牌跨区分销。</p><span class="roadNums"></span></a>
+<a href="#start"><small>一期　/　营业第 1–12 月</small><strong>从唐卡首单到门店复购</strong><p>原作邀客到馆，珠宝到店试戴，礼品小批试销。</p><span class="roadNums"></span></a>
+<a href="#assets"><small>二期　/　第 13–36 月</small><strong>用复购订单筛选投资对象</strong><p>先签长期供货，再选值得参股的工坊、品牌和渠道。</p><span class="roadNums"></span></a>
+<a href="#world"><small>三期　/　第 37–72 月</small><strong>从海外补货到当地经营</strong><p>侨商首采，门店试销。补货稳定后，再与当地团队开发新品。</p><span class="roadNums"></span></a>
 </div>
 </section>
 <section id="start" class="wrap pad">
 <div class="eyebrow">第一阶段　/　经营启动</div>
-<h2>首场选品会，先看唐卡与珠宝</h2>
-<p class="intro">蔚然带唐卡原作和玉石珠宝进馆，邀达人、市桥商户与侨商同桌选货。唐卡预约看原作，和田玉、南红到店试戴。先看哪类货能成交、扣退后有利润，再扩品。</p>
+<h2>一幅唐卡，第一单怎么成交？</h2>
+<p class="intro">屏幕里看画，难辨笔触和品相。第一场请画师当面讲解，让藏家对着原作谈价。企业买手想订一批礼，蔚然另备可打样、可补货的款式。</p>
 <div class="sample">
 <figure><img loading="lazy" decoding="async" src="assets/thangka.webp" id="sampleImg" alt="唐卡原作到馆选品示意"><figcaption id="sampleCaption">唐卡专场 · 逐件看原作</figcaption></figure>
-<div class="sampleStory"><div class="tabs" id="sampleTabs" aria-label="查看首批品类和联名方向"></div><div id="sampleInfo" aria-live="polite"></div></div>
+<div class="sampleStory"><div class="tabs" id="sampleTabs" aria-label="查看唐卡首单和其他品类的订货方式"></div><div id="sampleInfo" aria-live="polite"></div></div>
 </div>
-<details><summary>广州十三行如何成为品牌记忆点</summary><div class="detail">
-<p>首场把商馆拱窗、帆船用在展签、包装和双语选品册。再与全国非遗工坊开发珠宝配饰、广彩茶具、织绣礼赠。市桥试卖，侨商选样，按签样和补单安排生产。图样按地区及用途核权。</p>
+<div class="orderMath"><div><div class="eyebrow">算一笔海外采购单　/　按提案假设</div><h3>买手订 30 万元货，蔚然收多少？</h3>
+<p>以广彩茶具为例，买手确认样品和交期，工坊按样交货。按采购额的 12% 收服务费，蔚然这单确认 3.6 万元服务收入，另扣履约成本。</p></div>
+<div class="sumLine"><span>采购额 × 服务费率</span><strong>30 万 × 12% = 3.6 万</strong><small>原作寄售另议分成，宾馆食宿另结。</small></div></div>
+<p class="heritage">过去，广彩和丝绸经十三行走向海外。今天，番禺宾馆可以让海内外买手一次看齐多地手艺，离馆后还能按样补单。</p>
+<details class="place"><summary>为什么选番禺宾馆？为什么讲十三行？</summary><div class="detail">
+<div class="paired"><img loading="lazy" decoding="async" src="assets/hotel.webp" alt="番禺宾馆庭院"><div><h3>买手到馆，一趟能办完什么？</h3>
+<p>广交会曾将番禺宾馆列为境外采购商报到点。宾馆有 511 间客房，买手可以在同一地点看样、会客、用餐和住宿。</p>
+<p>例如，买手下午看样，晚餐时和工坊谈交期，次日签样。离馆后，蔚然在两天内发双语报价，后续补货沿用确认过的款号。</p></div></div>
+<p><b>十三行的故事落在展品上。</b> 一件广彩瓷、一方绣巾配一张双语展签，讲清它从哪里来，过去卖到哪里，今天谁在做。商馆窗格、帆影可用于展签和选品册设计，图样另核授权。</p>
+<p><b>向广交会学对接买家，向虹桥品汇学常年展销。</b> 采购商先报用途、数量和预算，蔚然按清单邀工坊赴约。专场结束后保留样品、报价有效期和补货联系人，买手不用等到下一场。</p>
+<p class="minor">以下为历史记录与经营参考，本项目由蔚然提议，未将相关机构列为合作方。</p>
+<div class="refs"><a href="https://cief.cantonfair.org.cn/html/cantonfair/cn/buyer/2012-09/70.shtml" target="_blank" rel="noopener noreferrer">广交会报到点历史名单</a><a href="https://wglj.gz.gov.cn/ztmb/gzhyn/xjjd/sxj/content/post_10219338.html" target="_blank" rel="noopener noreferrer">番禺宾馆资料</a><a href="https://gwj.gz.gov.cn/ghzt/gkwh/content/post_11106279.html" target="_blank" rel="noopener noreferrer">广州十三行商贸史</a><a href="https://www.shhqcbd.gov.cn/tzhq/tsyq/469488426901573.html" target="_blank" rel="noopener noreferrer">虹桥品汇常年展贸</a></div>
 </div></details>
 <div class="sub" id="business">
-<div class="eyebrow">番禺宾馆　/　四个经营板块</div><h2>一场订货会，四种收入</h2>
-<p class="intro">达人专场带来询价，门店接试戴和提货，会客厅接团购与侨商订单，孵化团队把可补货的款做成系列。每笔订单只记一次。</p>
+<div class="eyebrow">番禺宾馆　/　四个经营板块</div><h2>一张订单，四个团队怎么配合？</h2>
+<p class="intro">达人邀约，门店接待，会客厅谈采购，孵化团队安排打样。签约团队跟到交货和回款，一笔订单只记一次。点击各区查看面积和收费方式。</p>
 <div class="spaceCase"><figure><img id="zoneImg" src="assets/live.webp" alt="非标品达播讲解示意" loading="lazy"><figcaption id="zoneCaption"></figcaption></figure><div id="zones"></div></div>
 <p class="minor">四区合计 2,700 ㎡，另留 483.45 ㎡ 用于质检、收发、办公与通行。面积为拟分配，按现场交付条件落位。</p>
-<details><summary>首季计划与扩单条件</summary><div class="detail">
-<div class="miniSteps"><div><b>30 天 · 定样</b><p>从唐卡、和田玉、南红等 20 件来样中选 6 件，核来源、底价及渠道准入。</p></div>
-<div><b>60 天 · 验单</b><p>锁定 30 名试播达人，分批开播。市桥门店接预约、提货与退货，侨商试选样。</p></div>
-<div><b>90 天 · 扩单</b><p>首季计划 30 人首播、6 人复播，目标 12 人出单、签约 6 店。海外买手确认到岸报价后安排首采。</p></div></div>
-<p>扩单看三项。门店对照四周，双方都增利。达人连播两轮，扣退、佣金和投流后有盈余。海外 30 天售出超六成，补单预付款到账。</p>
+<details id="season" open><summary>前 90 天，怎样判断值得加场？</summary><div class="detail">
+<div class="miniSteps"><div><b>首月 · 先做 6 场</b><p>拟从唐卡、和田玉与南红等 20 件来样中选 6 件。核实货权、底价和展示许可，逐场记录预约、到场和实收。</p></div>
+<div><b>次月 · 计划 12 场</b><p>达人按题材分场介绍，门店承接试戴和售后。按货号核对成交、退货、佣金和投流支出。</p></div>
+<div><b>第三月 · 计划 18 场</b><p>首季非标品联播共 36 场，按 30 位达人各首播一次、其中 6 位各复播一次安排。目标为 12 位出单、签约 6 家门店。</p></div></div>
+<p><b>达标再扩单。</b> 达人连续两轮扣除退款、佣金和投流后仍有盈余才加场。门店对照四周，两方都增利才扩店。海外试销 30 天售出超六成、补单预付款到账才追加生产。</p>
 </div></details>
-<details><summary>达人选品与门店复购</summary><div class="detail paired"><img loading="lazy" decoding="async" src="assets/thangka.webp" alt="唐卡作品陈列示意" loading="lazy"><div>
+<details><summary>达人选品与门店复购</summary><div class="detail paired"><img loading="lazy" decoding="async" src="assets/brand.webp" alt="市桥珠宝选品与门店陈列示意"><div>
 <p><b>选品</b>　6 名选品与商务人员建立千款候选库，面向全网万名达人，首批每月邀约 10–30 位。</p>
 <p><b>达播</b>　唐卡先核属性、展示和交易权限。和田玉、南红核证书、尺寸与瑕疵。孤品只开一个成交口，卖出即锁货。</p>
 <p><b>复购</b>　线上选款，市桥试戴。获客户同意后按尺寸和偏好推荐同料新款。只给已签样、可补货的款安排同款复播。</p>
 </div></div></details>
 <details><summary>番禺与海内外渠道分工</summary><div class="detail paired">
-<img src="assets/hotel.webp" alt="番禺宾馆庭院" loading="lazy"><div>
-<p><b>宾馆与市桥</b>　会客厅接企业和侨团，市桥北部商圈门店接试戴、交付和复购。</p>
+<img src="assets/buyer.webp" alt="采购商在馆内挑选广彩样品示意" loading="lazy"><div>
+<p><b>宾馆与市桥</b>　会客厅承接藏家、采购商和侨团预约。珠宝交给市桥门店试戴、交付与售后，到店核销沿用原订单号。</p>
 <p><b>博物馆与产业带</b>　拟向东方博物馆逐件洽谈授权，邀钻汇及番禺工坊打样、质检。</p>
-<p><b>全国与海外</b>　产地寄售，达人试销，海外买手按样补货，把本地需求带回下一轮选品。</p>
+<p><b>全国与海外</b>　产地工坊按样生产，蔚然组织验货和交付。首批拟向马来西亚买手报价，按实销和到账情况安排下一批。</p>
 </div></div></details>
 </div>
 
 <section id="hotel" class="sub hotelPanel" aria-labelledby="hotelTitle">
 <div class="eyebrow">番禺宾馆　/　同租金下的年度增量</div>
-<div class="flex"><h2 id="hotelTitle">生意来到番禺，宾馆能多赚多少？</h2><button class="outline" type="button" data-try="hotel">调整宾馆测算</button></div>
-<p class="intro">全国达人来联播，品牌与工坊来定样，侨商来订货。宾馆先接团房、餐叙和会务，再把企业年会与散客复购留下来。</p>
+<div class="flex"><h2 id="hotelTitle">宾馆能多接多少住宿、餐饮和会务？</h2><button class="outline" type="button" data-try="hotel">调整宾馆测算</button></div>
+<p class="intro">一次采购会，蔚然收选品服务费，宾馆另收住宿、餐饮与外租会场费用。用同一团号核实消费，剔除原有客人改订、挤占和退款，再扣新增成本。</p>
 <div id="hotelSummary"><div class="hSummary"><div class="hCaption">宾馆年增经营贡献 <span>单位　万元</span></div><div class="hBars"><div><span>一期 · 营业首年</span><strong>114.36</strong><small>约增 5,381 人次</small></div><div><span>二期 · 第 3 年</span><strong>383.33</strong><small>约增 13,483 人次</small></div><div><span>三期 · 第 6 年</span><strong>665.73</strong><small>约增 21,583 人次</small></div></div></div><p class="hMath">年场地费 <b>216 万元</b>与同价出租相抵。首年另增 <b>2,943 间夜</b>、<b>8,665 人次用餐</b>和约 <b>48 场</b>会务。客人住店再用餐，客流只记一次。</p><div class="htTable"><div class="tableBox"><table><thead><tr><th scope="col">宾馆账 · 万元</th><th scope="col">第 1 年</th><th scope="col">第 3 年</th><th scope="col">第 6 年</th></tr></thead><tbody><tr><th scope="row">客房</th><td>117.73</td><td>396.30</td><td>671.65</td></tr><tr><th scope="row">餐饮</th><td>107.67</td><td>327.95</td><td>576.30</td></tr><tr><th scope="row">会务</th><td>17.17</td><td>58.32</td><td>113.40</td></tr><tr><th scope="row">新增营业收入</th><td>242.57</td><td>782.56</td><td>1,361.35</td></tr><tr><th scope="row">减 · 变动成本</th><td>104.21</td><td>330.24</td><td>575.63</td></tr><tr><th scope="row">减 · 专项固定费</th><td>24.00</td><td>69.00</td><td>120.00</td></tr></tbody><tfoot><tr><td>年增经营贡献</td><td>114.36</td><td>383.33</td><td>665.73</td></tr></tfoot></table></div></div><p class="minor">各列为当年情景，互不累加。先扣 25% 原客与挤占，再扣经营成本。若接待与内容排期只完成一半，三期年增贡献依次为 <b>45.18、167.99、297.78 万元</b>。均为税前测算。</p></div><button type="button" class="txt" data-share="hotel">单独分享宾馆收益页</button>
 <details id="hotelBill"><summary>谁会住下来？看三期团量与每批消费</summary><div class="detail">
 <div id="hotelOrigin"><div class="htTable"><div class="tableBox"><table><thead><tr><th scope="col">拟订房 · 批</th><th scope="col">第 1 年</th><th scope="col">第 3 年</th><th scope="col">第 6 年</th></tr></thead><tbody><tr><th scope="row">全国达人</th><td>144</td><td>432</td><td>552</td></tr><tr><th scope="row">品牌与门店</th><td>168</td><td>666</td><td>1,002</td></tr><tr><th scope="row">供应链</th><td>292</td><td>868</td><td>1,168</td></tr><tr><th scope="row">国内采购</th><td>48</td><td>198</td><td>198</td></tr><tr><th scope="row">海外侨商</th><td>24</td><td>74</td><td>362</td></tr></tbody><tfoot><tr><td>合计</td><td>676</td><td>2,238</td><td>3,282</td></tr></tfoot></table></div></div></div>
@@ -526,12 +614,12 @@ License: SIL-1.1
 <p><b>企业第二单。</b> 品牌到访每两批、采购与侨商每团各留一个企业联系人。宾馆销售在离店后 48 小时内发下次会议报价。按半数进入跟进期、其中两成另订一次测算。每场 40 人，含 20 间夜、4 桌、1 个外租厅档，只计不同日期独立结账的新活动。</p>
 <p class="minor">品牌散客和企业再订已分摊到客房、餐饮、会务。曝光折价、意向协议与未履约预订均不计收入。</p>
 </div></details>
-<details><summary>从 69.43 万元到新测算，哪些条件必须兑现？</summary><div class="detail">
+<details><summary>比原估算多在哪里？看房价、成本和接待上限</summary><div class="detail">
 <div id="hotelBridge"><p><b>首年比原估算多 44.92 万元。</b> 原来的 69.43 万元覆盖达人和采购团住宿、宴会、早茶与会租。保持房价、成本率和替代比例不变，补入以下业务。</p><div class="hBridge"><div class="row"><span>品牌与供应商住宿、正餐</span><b>+32.90</b></div><div class="row"><span>原有团队另购正餐</span><b>-0.29</b></div><div class="row"><span>企业另订年会与培训</span><b>+13.08</b></div><div class="row"><span>宾馆署名内容带来散客</span><b>+11.23</b></div><div class="row"><span>比原预算多付的人力与推广</span><b>-12.00</b></div></div><div class="htTable"><div class="tableBox"><table><thead><tr><th scope="col">年增 · 万元</th><th scope="col">第 1 年</th><th scope="col">第 3 年</th><th scope="col">第 6 年</th></tr></thead><tbody><tr><th scope="row">不计散客与再订</th><td>90.05</td><td>322.82</td><td>567.10</td></tr><tr><th scope="row">整体完成一半</th><td>45.18</td><td>167.99</td><td>297.78</td></tr><tr><th scope="row">按计划执行</th><td>114.36</td><td>383.33</td><td>665.73</td></tr></tbody></table></div></div><p>第一行剔除企业再订与品牌散客，固定费照付。按首年客源结构，整体完成约 <b>67.5%</b> 才能达到原估算。</p></div>
 <div id="hotelCapacity"><div class="htTable"><div class="tableBox"><table><thead><tr><th scope="col">年度承接上限</th><th scope="col">第 1 年</th><th scope="col">第 3 年</th><th scope="col">第 6 年</th></tr></thead><tbody><tr><th scope="row">房间配额／间夜</th><td>6,000</td><td>14,400</td><td>24,000</td></tr><tr><th scope="row">餐位配额／人次</th><td>18,000</td><td>48,000</td><td>84,000</td></tr><tr><th scope="row">会议配额／场</th><td>72</td><td>216</td><td>420</td></tr><tr><th scope="row">未承接再订／场</th><td>0.0</td><td>25.8</td><td>59.4</td></tr><tr><th scope="row">理论入住提升¹</th><td>1.58 点</td><td>5.31 点</td><td>9.00 点</td></tr></tbody></table></div></div><p><b>先看厅档。</b> 预留外租厅每月 6、18、35 场，先排采购与侨商。二、三期企业再订需求分别有 25.8、59.4 场未计入，转到淡季且确认房餐余量后才可接单。</p><p class="minor">¹ 以 511 间 × 365 天为分母折算百分点，非实际入住率。客房与餐位按 300 个可接待日，每天分别预留 20／48／80 间与 60／160／280 餐位人次。先接约定团客及体验，再接企业复订，余量接散客。表内量经四舍五入，金额按未取整期望值计算。</p></div>
 <p><b>价格与成本。</b> 客房 400 元／间夜，正餐和早茶各 100 元／人次，十人桌 1,800 元，外租会议厅 3,600 元／场。客房、餐饮、会议变动成本率为 30%、60%、25%。新增接待协调按 1、3、5 人，每人每年 18 万元，另留联名传播费 6、15、30 万元。</p>
 <p><b>先验 90 天。</b> 蔚然滚动报四周团期，宾馆收益经理按日期锁可售房、餐位与会议厅，提前 7 天释放未确认档期。销售以团号、渠道码匹配客房与餐饮账单，财务按同季、同周几、同展期复核。原客改订、满房挤占、退款、赠送及项目代付均扣除，第三方餐厅的流水不入账。首季满 90 天，用核销数据重算。转化未覆盖传播费先停加投，企业复订优先移到空档。</p>
-<p><b>比较基准。</b> 营业年场地费与普通出租均暂按每月 18 万元，筹备两个月 36 万元、可退押金另列。未计新增折旧、利息和所得税，宾馆贡献不并入蔚然项目利润或估值。</p>
+<p><b>比较基准。</b> 营业年场地费与普通出租均暂按每月 18 万元，筹备两个月 36 万元、可退押金另列。未计新增折旧、利息和所得税，宾馆贡献不并入蔚然项目利润或估值。差额先按未取整金额计算，再四舍五入至两位小数。</p>
 <p class="minor">按<a class="hotelRef" href="https://wglj.gz.gov.cn/ztmb/gzhyn/xjjd/sxj/content/post_10219338.html" target="_blank" rel="noopener noreferrer">广州市文广旅局公布的 511 间客房</a>折算理论容量。实际余量、到访意愿、转化率和价格均待宾馆核定。</p>
 <button class="outline" type="button" data-try="hotel">替换单价、转化率与可售量</button>
 </div></details>
@@ -541,7 +629,7 @@ License: SIL-1.1
 <section id="organization" class="orgSec"><div class="wrap pad">
 <div class="eyebrow">蔚然运营　/　组织架构</div>
 <div class="flex topOrg"><h2>集团治理与项目经营</h2><div class="orgLinks"><a class="outline" href="assets/chart.pdf" download="蔚然_产业组织架构图_V21.pdf">架构图 PDF</a><a class="outline" href="assets/roster.xlsx?v=223" download="蔚然_三阶段组织与人效测算_V22.3.xlsx">用人测算 Excel</a></div></div>
-<p class="intro">集团决定资本投向，蔚然运营番禺项目。四个板块各管利润，区域经理管交付和收款。品牌、工坊和渠道可以共同做一单，收入只记一次。</p>
+<p class="intro">集团定投资预算，蔚然运营公司签订单，区域经理负责交付和回款。四个板块分别核算利润，财务用同一订单号核对货款、退货与分成。</p>
 <button class="chartZoom" id="enlarge" aria-label="放大查看五层组织架构图"><img src="assets/chart.png" width="2640" height="1820" loading="lazy" alt="拟议股权、决策监督、集团六条专业线、经营与资产主体、项目及区域分工"></button>
 <div class="orgMobile">
 <div><small>01　股权安排</small><strong>拟设持股平台</strong><p>合作各方按协议约定表决、分配和退出。</p></div>
@@ -587,7 +675,7 @@ License: SIL-1.1
 <section id="assets" class="wrap pad">
 <div class="eyebrow">第二阶段　/　产业资本化</div>
 <h2>从复购订单，找到值得投资的企业</h2>
-<p class="intro">补货慢，先锁关键工序。复播受限，先谈系列授权。跨区交付难，先找联营渠道。二期拟用 3 亿元分批投资 18 家企业。</p>
+<p class="intro">例如，广彩茶具多次补货，窑期却排不上，先用长期供货协议锁定产能。只有订单能持续、工坊愿意共投，才考虑参股。二期拟用 3 亿元分批投资 18 家企业。</p>
 <div class="briefTable yearTable" id="domestic"></div>
 <details><summary>新增 560 家门店、14,400 场联播的执行计划</summary><div class="detail">
 <p><b>工坊</b>　先锁定玉石加工、镶嵌和质检能力，再按礼赠订单接入陶瓷、织绣工坊。6 家工坊分批验收交期与合格率。</p>
@@ -637,8 +725,8 @@ License: SIL-1.1
 </section>
 <section id="world" class="world"><div class="wrap pad">
 <div class="eyebrow">第三阶段　/　全球化</div>
-<h2>带整条产业链出海，在当地再做一遍</h2>
-<div class="market"><div><p class="intro">先让海外买手试销国内已验证的珠宝配饰和十三行礼赠。国内品牌、工坊与内容团队共同交付，当地伙伴再选本地工艺、培养主播、经营门店。两边分账。</p>
+<h2>从海外买手补货，到当地团队开店</h2>
+<div class="market"><div><p class="intro">拟从马来西亚试起。侨商在番禺选定珠宝配饰、广彩茶具或织绣礼品，先小批进货。当地门店报实销、退换和库存，蔚然凭补单回款安排工坊再生产。</p>
 <div class="lines">
 <p><b>国内供货</b>　侨商与买手先签样，国内工坊保交期，当地门店接售后。每地目标 60 家店、72 家采购机构。</p>
 <p><b>当地共创</b>　作者授权、工坊试产、主播测款，门店接复购。每地目标 150 家店、1,800 场联播、30 项许可。</p>
@@ -687,7 +775,7 @@ License: SIL-1.1
 <p id="investmentNote"></p><button class="txt" data-try="deal">试算不同退出价格</button>
 </div></details>
 <div class="sub" id="firstYear"><div class="eyebrow">第一阶段　/　首年经营账</div><h2>四个板块分别贡献多少</h2>
-<p class="intro">自营销售、联营分成与独立服务分别计收，同一合同只计一次。各板块扣除自身成本后，合并计算项目利润。</p>
+<p class="intro">自营按销售收入入账并扣除货品成本，联营只计约定分成，独立服务按交付收费。同一笔交易只归一个板块。四个板块扣除各自成本后，再扣共用开支和税费。</p>
 <div id="ledger"></div>
 <div class="cash" id="cash"></div>
 <details><summary>板块收入明细</summary><div class="detail" id="sources"></div></details>
@@ -696,10 +784,10 @@ License: SIL-1.1
 <details><summary>月度现金流</summary><div class="detail" id="months"></div></details>
 <div class="footacts"><button class="txt" data-save="op">导出三期明细</button><button class="txt" data-try="deal">收并购试算</button></div>
 </div>
-<div class="closing"><div><h2>番禺宾馆，海内外选样的第一站</h2><p>首场看唐卡、和田玉与南红。工坊带样，买手带采购清单。</p><div class="actions"><button class="btn" data-share="main"><svg><use href="#share"/></svg>分享提案</button><a class="btn ghost" href="#overview">回到首页</a></div></div></div>
+<div class="closing"><div><h2>第一步，定下唐卡专场</h2><p>宾馆确认场地、档期和房餐余量。蔚然带来作品清单、授权凭证和拟邀买家名单。首场结束核对订单与宾馆账单，满 90 天再定是否扩场。</p><div class="actions"><button class="btn" data-share="main"><svg><use href="#share"/></svg>分享提案</button><a class="btn ghost" href="#overview">回到首页</a></div></div></div>
 </section>
 </main>
-<footer><div class="wrap flex"><span>蔚然　·　番禺宾馆　/　V22.3 · H5</span><span>场景为策划示意，合作与授权以正式协议为准。测算不构成收益承诺。</span></div></footer>
+<footer><div class="wrap flex"><span>蔚然　·　番禺宾馆　/　V22.4 · H5</span><span>场景为策划示意，合作与授权以正式协议为准。测算不构成收益承诺。</span></div></footer>
 <dialog id="chartDialog" aria-labelledby="ctitle"><div class="dialogTop"><h2 id="ctitle">组织架构 · 滑动查看</h2><button aria-label="关闭架构图" class="close" data-close="chartDialog"><svg><use href="#close"/></svg></button></div><div class="chartPan"><img id="chartDetail" alt="蔚然产业组织架构放大图"></div></dialog>
 <dialog id="trial" aria-labelledby="trialTitle"><div class="dialogTop"><h2 id="trialTitle">经营试算</h2><button aria-label="关闭试算" class="close" data-close="trial"><svg><use href="#close"/></svg></button></div><div class="inside">
 <p id="introTry"></p><form id="tryForm" novalidate><div id="inputs"></div><div class="operations"><button class="solid" type="submit">计算结果</button><button class="outline" type="button" id="reset">恢复初始值</button></div></form>
@@ -2259,10 +2347,11 @@ function metric(a,x,u='万元'){return '<div><span>'+a+'</span><strong>'+x+'<em>
 function rows2(data){return data.map(([name,v])=>'<div class="row"><span>'+name+'</span><b>'+v+'</b></div>').join('')}
 function pairList(data){return '<dl>'+data.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')+'</dl>'}
 const collection=[
-['唐卡','assets/thangka.webp','唐卡专场 · 逐件看原作','一件一档，预约看原作',[
- ['选货','蔚然提供首批唐卡，逐件核作者、来源、年代依据与品相。'],
- ['到馆','达人按获准范围介绍工艺，引导有意向的买家预约看实物。展示、直播和销售分别核准入。'],
- ['成交','核清货权与交付条件后锁定实物。已售作品下架，下一场换同题材新作。']]],
+ ['唐卡','assets/thangka.webp','唐卡专场 · 原作逐件建档','藏家看中一幅原作，钱怎么结？',[
+ ['进馆','蔚然与画师或持有人逐件核作者、来源、年代依据和品相，约定底价、分成和退换条件。'],
+ ['看画','展示、直播、交易分别核准。达人只在许可范围内邀约，画师到场讲工艺，买家核对作品与档案。'],
+ ['交付','买家确认后锁定唯一货号，按约收款，签收留凭证。原作下架，蔚然按扣退后的净销额与供货方结算。'],
+ ['下一单','收藏者可预约同一画师的新作。企业若想订礼，另选可授权的图样和样品。']]],
 ['玉石珠宝','assets/fan.webp','和田玉、南红 · 可换坠配饰示意','和田玉、南红先试戴，再选款',[
  ['选货','逐件核证书、尺寸、重量和瑕疵。按预算配三款，图文和实物用同一货号。'],
  ['成交','达人讲实物差别，市桥门店按预约备货。线上已付款，到店只核销。'],
@@ -2280,20 +2369,38 @@ const collection=[
  ['双向开发','家庭到馆印双语货单，海外华校订材料包。'],
  ['复订','按人次收课费，按班续订新主题。']]]
 ]
+const giftStory=[
+ ['询价','企业给出用途、预算、数量和交期。会客厅另选广彩茶具、织绣等可量产样品。'],
+ ['核权','购买原作不包含复制许可。涉及原作图样时，先另签用途、地区、期限和授权费，再交工坊打样。'],
+ ['签样','买家确认样品编号、单价和交期，按约支付预付款。工坊按样生产，验收后结尾款。'],
+ ['复订','买手凭样号补货。蔚然按约收采购服务费或联营分成，同一订单不重复记账。']
+]
+function orderRoute(gift){
+ const [,img,cap,title,steps]=collection[0]
+ $('sampleImg').src=gift?'assets/buyer.webp':img
+ $('sampleImg').alt=gift?'买手挑选企业礼品示意':'唐卡原作陈列示意'
+ $('sampleCaption').textContent=gift?'企业订礼 · 按样报价与交付':cap
+ $('orderText').innerHTML='<h3>'+(gift?'企业要订一批礼品，怎么接？':title)+'</h3>'+pairList(gift?giftStory:steps)
+ all('#orderRoute button').forEach((el,j)=>el.setAttribute('aria-pressed',j===Number(gift)))
+}
 function selectSample(i){
  const [name,img,tag,title,ds]=collection[i]
- $('sampleImg').src=img;$('sampleImg').alt=tag+'设计示意';$('sampleCaption').textContent=tag
- $('sampleInfo').innerHTML='<h3>'+title+'</h3>'+pairList(ds)
+ $('sampleImg').src=img;$('sampleImg').alt=tag+'（示意）';$('sampleCaption').textContent=tag
+ if(i===0){
+  $('sampleInfo').innerHTML='<div id="orderRoute" role="group" aria-label="选择买家需求"><button type="button" aria-controls="orderText">藏家买原作</button><button type="button" aria-controls="orderText">企业订礼品</button></div><div id="orderText"></div>'
+  all('#orderRoute button').forEach((el,j)=>el.onclick=()=>orderRoute(j===1))
+  orderRoute(false)
+ }else $('sampleInfo').innerHTML='<h3>'+title+'</h3>'+pairList(ds)
  all('#sampleTabs button').forEach((el,j)=>el.setAttribute('aria-pressed',i===j))
 }
-$('sampleTabs').innerHTML=collection.map(x=>'<button>'+x[0]+'</button>').join('')
+$('sampleTabs').innerHTML=collection.map(x=>'<button type="button" aria-controls="sampleInfo">'+x[0]+'</button>').join('')
 all('#sampleTabs button').forEach((el,i)=>el.onclick=()=>selectSample(i))
 selectSample(0)
 const zoneList=[
- ['达人直播','900','assets/live.webp','全国选品 · 馆内走播与多地复播','蔚然组织唐卡、和田玉、南红等非标品。孤品成交锁货，常销款多地复播。按扣退净销分成或自营结算。'],
- ['品牌露出与门店','750','assets/front.webp','十三行联名陈列 · 实体体验与会员复购','品牌方支付展陈、首发和运营费。线上引流到店，会员复购按货号追踪，联营按实销分成。'],
- ['城市会客厅','600','assets/meeting.webp','侨团家宴 · 采购会与企业年约','承接侨团选样和企业集采，两天内发双语报价。会客按场、采购按批、课程按人次收费，宾馆餐宿另结。'],
- ['产业孵化','450','assets/stage.webp','品牌、门店、主播与工坊共创','品牌做新品，门店试运营，主播试播，创作者授权，工坊签样。按交付收服务费，复购稳定后再评估投资。']
+ ['达播与自营','900','assets/live.webp','画师讲工艺 · 达人邀约看样','达人按许可讲解工艺，蔚然承接到馆预约。孤品售出即下架，常销款可复播。联营按扣退净销分成，自营销售另按货号结算。'],
+ ['品牌与门店','750','assets/front.webp','广彩与织绣陈列 · 门店体验及复购','品牌可单独购买陈列或首发服务。顾客预约试戴、提货和售后，联营商品按实销分成。线上已付的订单，到店不再计收入。'],
+ ['城市会客厅','600','assets/meeting.webp','侨团家宴 · 采购会与企业年约','蔚然收采购清单，组织工坊当面选样，两天内发双语报价。会客按场、采购服务按批、课程按人次收费，宾馆餐宿另结。'],
+ ['产业孵化','450','assets/stage.webp','品牌、门店、主播与工坊共创','企业提需求，创作者签授权，工坊打样，门店试销。按合同验收打样与运营服务后收费，复购稳定再评估投资。']
 ]
 $('zones').innerHTML=zoneList.map(([name,s,i,t,d],j)=>'<div class="zone"><button aria-controls="zd'+j+'"><b>'+name+'</b><span>'+s+' ㎡</span><i></i></button><p id="zd'+j+'">'+d+'</p></div>').join('')
 function selectZone(i){
@@ -2417,7 +2524,7 @@ $('entities').innerHTML=pairList([
  ['线上文玩品牌','先做唐卡、和田玉和南红专场。唐卡看预约成交与回款，珠宝看扣退毛利、复购和周转。数据稳定后再谈品牌参股或产业转让。'],
  ['实体门店','从珠宝试戴、提货与售后联营起步。按单店现金流、租约和储值责任评估门店公司，成熟后可转让给区域连锁。'],
  ['主播与机构','用可补货的同款换主播试播，核账号、素材授权和头部依赖。可投资内容机构，退出时转让机构股权。'],
- ['原创 IP','十三行联名图样先按品类授权，核许可费、版税和期限。适合长期经营的图样可受让约定财产权，再由文创企业接手。'],
+ ['原创 IP','以商馆窗格、帆影为灵感创作的新图样先核权属，再按品类授权，核许可费、版税和期限。适合长期经营的图样可受让约定财产权，再由文创企业接手。'],
  ['工坊与供应链','凭复订与质检记录评估设备、产能和专用模具。优先签供货协议，稳定后参股或整合，由制造商承接。'],
 
 ])
@@ -2431,15 +2538,16 @@ const liveParts=[
  ['联名共创',sum(liveSchedule,'coop'),sum(liveSchedule,'coop')*.13,'24 个系列中按 12 个测算，各 150 场。扣退 20%，再剔除分流 20%']
 ]
 $('sources').innerHTML='<h3>达播与自营 · 万元</h3>'+table(['业务','商品净流水','项目收入'],liveParts.map(x=>[x[0],num(x[1]),num(x[2])]),['合计',num(base.lines[0].gmv),num(base.lines[0].sales)])+
- '<p><b>非标先开场。</b> 900 场为排期上限，首年按 720 场计。头部 24 场 × 80 万、垂类 120 场 × 30 万、走播 576 场 × 10 万。扣退 25%，再扣 20% 老款分流。首季 36 场，复播连续两轮有盈余后再加场。</p>'+
+ '<p><b>唐卡、珠宝等非标品合计。</b> 900 场为排期上限，首年按 720 场计。头部 24 场 × 80 万、垂类 120 场 × 30 万、走播 576 场 × 10 万。扣退 25%，再扣 20% 老款分流。首季按 6、12、18 场逐月安排，共 36 场，复播连续两轮有盈余后再加场。</p>'+
  '<p><b>共创按补单推进。</b> 第 4 个月起，24 个候选系列按 12 个进入复播，每系列 150 场，场均 75 件 × 500 元。扣退与分流各 20%。两类专项均按净销分成 13%，未签经营权收入按零计。</p>'+
  '<p class="minor">常规经营含日常达播、自营及改款，按独立订单归集。首年达播板块直接变动成本按收入的 33% 估列。孤品按同品类轮换，不重复计算已售单品。</p>'+
  pairList([
  ['品牌与门店','收入 '+num(base.lines[1].sales)+' 万，包括展陈、首发、商圈服务及代运营等 2,584.80 万，联营、联售和渠道分成 1,746.01 万。市桥 60 店与外地新增 72 店分批接入，按 592 个有效店月计算新增直购、到店和会员复购，剔除原客群。'],
- ['城市会客厅','收入 '+num(base.lines[2].sales)+' 万，包括采购及经销 2,111 万，会客、策展与课程等 1,245.55 万。其中海外来样按询单 120 家，半数签样，其中六成首采，首采满两个月后跟进，年内另有 9 批复订，按每批 30 万、服务费 12% 计收入 162 万。家庭工坊 240 场 × 16 人 × 268 元，计课费 102.91 万。'],
+ ['城市会客厅','收入 '+num(base.lines[2].sales)+' 万，包括采购及经销 2,111 万，会客、策展与课程等 1,245.55 万。海外采购按 120 家询单、60 家签样、36 家首采测算。首采满两个月后跟进，预计年内另有 9 批复订。合计 45 批 × 30 万元 × 12% 服务费率，计收入 162 万元，已含在采购及经销中。家庭工坊 240 场 × 16 人 × 268 元，计课费 102.91 万。'],
  ['产业孵化','收入 '+num(base.lines[3].sales)+' 万。许可、师训、品控与区域运营等 2,170.92 万。独立验收 58 份共 720 万，按份数 × 单价（万元）计算，品牌 12 × 18、门店 8 × 15、主播 24 × 5、IP 6 × 24、工坊 8 × 15。']
 ])+'<p class="minor">场次、店数、签约量和价格均为测算输入，未作为已签订单。商品按退款和原单分流后的净交易额统计，纯服务不计商品流水。</p>'
 const floorRatio=(base.fixed-base.bonus+base.setup+base.dep+base.tech)/(base.sales*.985-base.direct)
+$('coverLine').textContent=' 按现有价格、成本结构和业务占比，收入达到计划的 '+num(floorRatio*100,1)+'% 可保本。'
 $('breakeven').innerHTML='<p>按四个板块等比例完成、价格与成本结构不变测算，保本时不提绩效池。项目收入达到约 <b>'+num(base.sales*floorRatio)+' 万元</b>，即计划的 <b>'+num(floorRatio*100,1)+'%</b>，可以覆盖成本。若低毛利业务占比上升，保本线随之提高。</p><p>筹备两个月合计支出 <b>'+num(base.opening)+' 万元</b>，含设备首款、筹备费用、系统联调与押金。开业后按月滚动核对未来八周收付，优先保证已售商品交付和退款，现金不足时暂停新投放和扩店。</p><p>从第 4 个月起，逐项核对达人复播、门店续约和海外补单。按当前排期，最后三个月占全年项目收入约 '+num(sum(base.months.slice(-3),'income')/base.sales*100,1)+'%。若渠道扩张落后，应下调对应板块达成率，再评估资金缺口。</p>'
 $('bridge').innerHTML=rows2([['直接变动成本',num(base.direct)],['固定费用与获客',num(base.fixed)],['筹备费用',num(base.setup)],['设备折旧',num(base.dep)],['坏账及其他税费预留',num(base.bad+base.duty)],['共用系统适配与维护',num(base.tech)],['项目税前利润',num(base.pre)],['所得税估算',num(base.tax)],['项目税后利润',num(base.net)]])+'<p>固定费用与获客含营业期用工 '+num(base.fixedPay+base.outsource+base.bonus)+' 万元，筹备费含两个月核心团队 50 万元。场地假设每月 18 万元，筹备、运营共 14 个月，已纳入上表。设备投入 '+num(base.cap)+' 万元，按五年折旧。按项目收入预留 1% 坏账、0.5% 其他税费，正税前利润按 25% 估算所得税，均为情景假设。</p><p>全年含筹备现金支出 '+num(base.totalCost)+' 万元，已含设备全款和税费，另付可退押金 '+num(base.deposit)+' 万元。周转备资是收付时差形成的资金需求，不能再加到总支出上。</p>'
 $('months').innerHTML=table(['万元','当月回款','当月支出','累计净现金'],[['筹备','—',num(base.opening),num(-base.opening)],...base.months.map(x=>[x.month+' 月',num(x.collect),num(x.pay),num(x.cash)])],['合计',num(base.received),num(base.totalCost+base.deposit),num(base.cash)])+'<p>累计净现金按项目自身收支计算，未加外部注资。筹备支出含可退押金。月内峰值按当月回款前计算。</p>'
@@ -2499,6 +2607,8 @@ function hotelRender(){
  const hs=hotelAccount(),[h]=hs,half=hotelAccount([50,...hotelBase.slice(1)])
  const years=['一期 · 营业首年','二期 · 第 3 年','三期 · 第 6 年']
  const simple=hotelAccount(hotelBase.map((x,j)=>[9,24].includes(j)?0:x))
+ $('stayFull').textContent=num(h.net)+' 万元'
+ $('stayHalf').innerHTML='预计增量为 <b>'+num(half[0].net)+' 万元</b>。'
  $('hotelSummary').innerHTML='<div class="hSummary"><div class="hCaption">宾馆年增经营贡献 <span>单位　万元</span></div><div class="hBars">'+hs.map((a,i)=>'<div><span>'+years[i]+'</span><strong>'+num(a.net)+'</strong><small>约增 '+num(a.people,0)+' 人次</small></div>').join('')+'</div></div>'+
  '<p class="hMath">年场地费 <b>216 万元</b>与同价出租相抵。首年另增 <b>'+num(h.rooms,0)+' 间夜</b>、<b>'+num(h.seats,0)+' 人次用餐</b>和约 <b>'+num(h.events,0)+' 场</b>会务。客人住店再用餐，客流只记一次。</p>'+
  hotelTable('宾馆账 · 万元',hs,hotelAmounts,['年增经营贡献','net'])+
@@ -2698,7 +2808,7 @@ window.addEventListener('load',()=>{
   let [type,...nums]=v.split('~'); if(type==='hotel'&&!q.has('v223')&&!q.has('v222')&&q.has('v221'))type='classic'
   if(['op','deal','tool','hotel','classic'].includes(type)&&nums.every(x=>/^\d{1,6}(\.\d{1,2})?$/.test(x))&&!errorOf(type,nums.map(Number))){
    openTrial(type,nums.map(Number))
-   if(!q.has('v223')&&['op','hotel','tool'].includes(type))$('introTry').textContent='已沿用旧链接的输入，结果按 V22.3 的排期和经营计划重算。'+defs[type].desc
+   if(!q.has('v223')&&['op','hotel','tool'].includes(type))$('introTry').textContent='已沿用旧链接的输入，结果按原排期与现行测算口径重算。'+defs[type].desc
   }
   else{$('oldLink').textContent='本次试算链接不完整，以下为提案原值。';$('oldLink').hidden=false}
  }else if(q.has('v20')||q.has('v19')||q.has('v18')||q.has('v17')||q.has('v16'))$('oldLink').hidden=false
